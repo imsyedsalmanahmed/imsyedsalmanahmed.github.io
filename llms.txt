@@ -1,0 +1,18 @@
+# Syed Salman Ahmed
+
+> Systems Analyst and IT Project Lead at Premier Candle Corp, Mississauga, Ontario, Canada. 25 years in IT, PMP, 70+ certifications. Writes about identity and access management governance, cybersecurity governance, IT project delivery, and ERP on the IBM i platform.
+
+## About
+
+- [Syed Salman Ahmed](https://imsyedsalmanahmed.github.io/): Systems Analyst and IT Project Lead at Premier Candle Corp, Mississauga, Ontario, Canada.
+
+## Writing
+
+- [Access reviews that mean something](https://imsyedsalmanahmed.github.io/access-reviews.html): What an access review must answer, and how I run one.
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/imsyedsalmanahmed)
+- [YouTube](https://www.youtube.com/@ittechsalman)
+- [Instagram](https://www.instagram.com/ittech.salman)
+- [Threads](https://www.threads.com/@ittech.salman)
