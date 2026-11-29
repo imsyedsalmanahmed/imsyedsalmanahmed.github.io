@@ -9,6 +9,7 @@
 ## Writing
 
 - [Access reviews that mean something](https://imsyedsalmanahmed.github.io/access-reviews.html): What an access review must answer, and how I run one.
+- [MFA that people actually complete](https://imsyedsalmanahmed.github.io/mfa-that-people-complete.html): Where MFA is required, and three things that make people actually complete it.
 
 ## Profiles
 
